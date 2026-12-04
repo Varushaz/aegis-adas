@@ -28,6 +28,20 @@ The project connects core Electronics and Communication Engineering concepts wit
 * Generate audible warnings through a buzzer.
 * Explore the foundations of driver-assistance and collision-warning systems.
 
+## Technical Documentation
+
+Explore the engineering documentation:
+
+| Documentation | Description |
+|---|---|
+| [System Architecture](docs/system-architecture.md) | System design and functional blocks |
+| [Hardware Connections](docs/hardware-connections.md) | Hardware components and pin mapping |
+| [Working Principle](docs/working-principle.md) | System operation and decision logic |
+| [Testing & Validation](docs/testing-and-validation.md) | Testing strategy and validation criteria |
+| [Development Roadmap](docs/development-roadmap.md) | Development milestones |
+| [Limitations & Safety](docs/limitations-and-safety.md) | Engineering limitations and safety |
+| [Documentation Index](docs/README.md) | Complete technical documentation |
+
 3. System Architecture
 
        HC-SR04 Sensor
