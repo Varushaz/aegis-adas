@@ -1,5 +1,6 @@
+
 <div align="center">
-  <img src="assets/project-banner.png" width="100%" alt="AEGIS-ADAS Project Banner">
+  <img src="assets/58D1777D-36E6-41C4-87CA-C52AD1AC27E4.png" width="100%" alt="AEGIS-ADAS Project Banner">
 </div>
 
 AEGIS-ADAS
