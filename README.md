@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/project-banner.png" width="100%" alt="AEGIS-ADAS Project Banner">
+</div>
+
 AEGIS-ADAS
 
 Embedded Driver Assistance & Collision Warning Prototype
